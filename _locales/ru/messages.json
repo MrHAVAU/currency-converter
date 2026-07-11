@@ -1,0 +1,95 @@
+{
+  "extensionName": {
+    "message": "Конвертер валют",
+    "description": "Название расширения: панель инструментов, popup и магазин"
+  },
+  "extensionDescription": {
+    "message": "Быстрый конвертер валют с избранными валютами для одновременного сравнения курсов.",
+    "description": "Описание расширения в магазине"
+  },
+  "refreshRatesTitle": {
+    "message": "Обновить курсы",
+    "description": "Title/aria-label кнопки обновления курсов"
+  },
+  "openInWindowTitle": {
+    "message": "Открыть в отдельном окне",
+    "description": "Title/aria-label кнопки открепления popup в отдельное окно"
+  },
+  "amountLabel": {
+    "message": "Сумма",
+    "description": "aria-label поля ввода суммы"
+  },
+  "searchCodeOrNamePlaceholder": {
+    "message": "Код или название…",
+    "description": "Placeholder поля поиска в выпадающем списке базовой валюты"
+  },
+  "emptyFavoritesMessage": {
+    "message": "Добавьте валюту ниже, чтобы сравнивать её здесь.",
+    "description": "Сообщение, когда список избранных валют пуст"
+  },
+  "addCurrencyPlaceholder": {
+    "message": "Добавить валюту в избранное…",
+    "description": "Placeholder поля добавления валюты в избранное"
+  },
+  "loadingRates": {
+    "message": "Загрузка курсов…",
+    "description": "Статус при первой загрузке, пока кэша ещё нет"
+  },
+  "justNow": {
+    "message": "только что",
+    "description": "Относительное время для обновления курса менее минуты назад"
+  },
+  "rateUpdated": {
+    "message": "Курс обновлён: $TIME$",
+    "description": "Статус с относительным временем последнего обновления",
+    "placeholders": {
+      "time": { "content": "$1", "example": "5 минут назад" }
+    }
+  },
+  "noDataAvailable": {
+    "message": "Нет данных",
+    "description": "Показывается вместо суммы, если для валюты нет курса"
+  },
+  "removeFromFavoritesAria": {
+    "message": "Убрать $CODE$ из избранного",
+    "description": "aria-label кнопки удаления валюты из избранного",
+    "placeholders": {
+      "code": { "content": "$1", "example": "USD" }
+    }
+  },
+  "rateUpdateFailedFallback": {
+    "message": "Не удалось обновить курс, показаны последние известные данные",
+    "description": "Статус, когда обновление не удалось, но есть старый кэш"
+  },
+  "errorBadStatus": {
+    "message": "Не удалось загрузить курсы: сервис ответил статусом $STATUS$",
+    "description": "Ошибка полной загрузки курсов — сервис вернул код ошибки HTTP",
+    "placeholders": {
+      "status": { "content": "$1", "example": "500" }
+    }
+  },
+  "errorInvalidFormat": {
+    "message": "Не удалось загрузить курсы: сервис вернул некорректные данные",
+    "description": "Ошибка полной загрузки курсов — неожиданный формат ответа"
+  },
+  "errorNetwork": {
+    "message": "Не удалось загрузить курсы: нет соединения с интернетом",
+    "description": "Ошибка полной загрузки курсов — сбой сети при обращении к API"
+  },
+  "errorUnknown": {
+    "message": "Не удалось загрузить курсы: неизвестная ошибка",
+    "description": "Ошибка полной загрузки курсов — код ошибки не распознан"
+  },
+  "noConnectionMessage": {
+    "message": "Нет соединения с сервисом курсов",
+    "description": "Показывается, если фоновый скрипт вообще не ответил"
+  },
+  "detachWindowFailed": {
+    "message": "Не удалось открыть отдельное окно",
+    "description": "Ошибка при попытке открыть popup в отдельном окне"
+  },
+  "nothingFound": {
+    "message": "Ничего не найдено",
+    "description": "Пустой результат поиска валюты"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "extensionName": {
+    "message": "Currency Converter",
+    "description": "Extension name: toolbar, popup, and store listing"
+  },
+  "extensionDescription": {
+    "message": "Fast currency converter with favorite currencies for comparing rates side by side.",
+    "description": "Extension description in the store listing"
+  },
+  "refreshRatesTitle": {
+    "message": "Refresh rates",
+    "description": "Title/aria-label for the refresh rates button"
+  },
+  "openInWindowTitle": {
+    "message": "Open in a separate window",
+    "description": "Title/aria-label for the detach-to-window button"
+  },
+  "amountLabel": {
+    "message": "Amount",
+    "description": "aria-label for the amount input field"
+  },
+  "searchCodeOrNamePlaceholder": {
+    "message": "Code or name…",
+    "description": "Placeholder for the search field in the base currency dropdown"
+  },
+  "emptyFavoritesMessage": {
+    "message": "Add a currency below to compare it here.",
+    "description": "Message shown when the favorites list is empty"
+  },
+  "addCurrencyPlaceholder": {
+    "message": "Add a currency to favorites…",
+    "description": "Placeholder for the add-to-favorites input field"
+  },
+  "loadingRates": {
+    "message": "Loading rates…",
+    "description": "Status shown on first load, before any cache exists"
+  },
+  "justNow": {
+    "message": "just now",
+    "description": "Relative time when the rate was updated less than a minute ago"
+  },
+  "rateUpdated": {
+    "message": "Rate updated: $TIME$",
+    "description": "Status with the relative time of the last update",
+    "placeholders": {
+      "time": { "content": "$1", "example": "5 minutes ago" }
+    }
+  },
+  "noDataAvailable": {
+    "message": "No data",
+    "description": "Shown instead of an amount when no rate is available for a currency"
+  },
+  "removeFromFavoritesAria": {
+    "message": "Remove $CODE$ from favorites",
+    "description": "aria-label for the remove-from-favorites button",
+    "placeholders": {
+      "code": { "content": "$1", "example": "USD" }
+    }
+  },
+  "rateUpdateFailedFallback": {
+    "message": "Couldn't refresh the rate, showing last known data",
+    "description": "Status when a refresh fails but an older cache is available"
+  },
+  "errorBadStatus": {
+    "message": "Couldn't load rates: the service responded with status $STATUS$",
+    "description": "Full load failure — the service returned an HTTP error status",
+    "placeholders": {
+      "status": { "content": "$1", "example": "500" }
+    }
+  },
+  "errorInvalidFormat": {
+    "message": "Couldn't load rates: the service returned unexpected data",
+    "description": "Full load failure — unexpected response format"
+  },
+  "errorNetwork": {
+    "message": "Couldn't load rates: no internet connection",
+    "description": "Full load failure — network error while calling the API"
+  },
+  "errorUnknown": {
+    "message": "Couldn't load rates: unknown error",
+    "description": "Full load failure — unrecognized error code"
+  },
+  "noConnectionMessage": {
+    "message": "Couldn't connect to the rates service",
+    "description": "Shown when the background script doesn't respond at all"
+  },
+  "detachWindowFailed": {
+    "message": "Couldn't open a separate window",
+    "description": "Error when trying to open the popup in a separate window"
+  },
+  "nothingFound": {
+    "message": "Nothing found",
+    "description": "Empty currency search result"
+  }
+}
